@@ -2,9 +2,11 @@
 
 Простая прога на C++ которая показывает статус вашей PlayStation 3 в Discord Rich Presence
 
-![](8nndwr9.png)
-![](f8b8hqk.png)
-
+<p align="center">
+  <img src="f8b8hqk.png" width="310" alt="Discord" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="8nndwr9.png" width="380" alt="PS3 Discord RPC" />
+</p>
 
 ## Что умеет
 
