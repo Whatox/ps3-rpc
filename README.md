@@ -2,6 +2,8 @@
 
 Простая прога на C++ которая показывает статус вашей PlayStation 3 в Discord Rich Presence
 
+![](8nndwr9.png)
+![](f8b8hqk.png)
 
 
 ## Что умеет
